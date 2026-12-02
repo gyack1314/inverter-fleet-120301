@@ -1,0 +1,197 @@
+{
+  "events": [
+    {
+      "receivedAt": 62,
+      "device": "I3",
+      "type": "running",
+      "payload": {
+        "active": "BX-2",
+        "mode": "fast",
+        "serial": "r8",
+        "params": "c3",
+        "at": 60
+      }
+    },
+    {
+      "receivedAt": 66,
+      "device": "station-S",
+      "type": "response",
+      "payload": {
+        "unit": "I3",
+        "mode": "fast",
+        "version": "BX-2",
+        "params": "c3",
+        "loadKw": [
+          30,
+          40
+        ],
+        "ms": [
+          22,
+          23,
+          27
+        ],
+        "group": [
+          "I1",
+          "I3"
+        ],
+        "at": 64
+      }
+    },
+    {
+      "receivedAt": 67,
+      "device": "station-T",
+      "type": "response",
+      "payload": {
+        "unit": "J1",
+        "mode": "fast",
+        "version": "BX-2",
+        "params": "c3",
+        "loadKw": [
+          38,
+          41
+        ],
+        "ms": [
+          19,
+          21,
+          25
+        ],
+        "group": [
+          "J1"
+        ],
+        "at": 65
+      }
+    },
+    {
+      "receivedAt": 74,
+      "device": "I2",
+      "type": "running",
+      "payload": {
+        "active": "BX-1",
+        "mode": "ordinary",
+        "serial": "r3",
+        "params": "c1",
+        "at": 73
+      }
+    },
+    {
+      "receivedAt": 107,
+      "device": "I2",
+      "type": "update",
+      "payload": {
+        "target": "BX-2",
+        "job": "u2",
+        "stage": "flash",
+        "at": 106
+      }
+    },
+    {
+      "receivedAt": 112,
+      "device": "I3",
+      "type": "limit",
+      "payload": {
+        "serial": "r8",
+        "maxKw": 27,
+        "temperatureC": [
+          50,
+          55
+        ],
+        "at": 111
+      }
+    },
+    {
+      "receivedAt": 117,
+      "device": "I2",
+      "type": "link",
+      "payload": {
+        "state": "offline",
+        "at": 117
+      }
+    },
+    {
+      "receivedAt": 125,
+      "device": "I2",
+      "type": "update",
+      "payload": {
+        "target": "BX-2",
+        "job": "u2",
+        "stage": "activate",
+        "at": 123
+      }
+    },
+    {
+      "receivedAt": 133,
+      "device": "I2",
+      "type": "running",
+      "payload": {
+        "active": "BX-2",
+        "mode": "ordinary",
+        "serial": "r4",
+        "params": "c2",
+        "at": 131
+      }
+    },
+    {
+      "receivedAt": 144,
+      "device": "station-S",
+      "type": "response",
+      "payload": {
+        "unit": "I2",
+        "mode": "fast",
+        "version": "BX-2",
+        "params": "c2",
+        "loadKw": [
+          41,
+          43
+        ],
+        "ms": [
+          27,
+          35,
+          49
+        ],
+        "group": [
+          "I1",
+          "I2",
+          "I3"
+        ],
+        "at": 142
+      }
+    },
+    {
+      "receivedAt": 154,
+      "device": "I3",
+      "type": "limit",
+      "payload": {
+        "serial": "r8",
+        "maxKw": 42,
+        "temperatureC": [
+          39,
+          45
+        ],
+        "at": 152
+      }
+    },
+    {
+      "receivedAt": 166,
+      "device": "I2",
+      "type": "update",
+      "payload": {
+        "target": "BX-1",
+        "job": "u2-restore",
+        "stage": "received",
+        "at": 165
+      }
+    },
+    {
+      "receivedAt": 193,
+      "device": "I2",
+      "type": "running",
+      "payload": {
+        "active": "BX-1",
+        "mode": "ordinary",
+        "serial": "r5",
+        "params": "c1",
+        "at": 190
+      }
+    }
+  ]
+}

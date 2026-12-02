@@ -1,0 +1,106 @@
+{
+  "units": {
+    "I1": {
+      "site": "S",
+      "kw": 45,
+      "branches": [
+        "g1"
+      ],
+      "upgradeFamily": "AX"
+    },
+    "I2": {
+      "site": "S",
+      "kw": 53,
+      "branches": [
+        "g1"
+      ],
+      "upgradeFamily": "BX"
+    },
+    "I3": {
+      "site": "S",
+      "kw": 48,
+      "branches": [
+        "g2"
+      ],
+      "upgradeFamily": "BX"
+    },
+    "J1": {
+      "site": "T",
+      "kw": 50,
+      "branches": [
+        "k1"
+      ],
+      "upgradeFamily": "BX"
+    }
+  },
+  "versions": {
+    "AX-1": {
+      "modes": [
+        "ordinary"
+      ],
+      "noInterrupt": [
+        "flash"
+      ]
+    },
+    "BX-1": {
+      "modes": [
+        "ordinary"
+      ],
+      "noInterrupt": [
+        "flash"
+      ]
+    },
+    "BX-2": {
+      "modes": [
+        "ordinary",
+        "fast"
+      ],
+      "maxLatencyMs": 32,
+      "noInterrupt": [
+        "activate",
+        "flash"
+      ]
+    }
+  },
+  "sites": {
+    "S": {
+      "branches": {
+        "g1": 75,
+        "g2": 65
+      },
+      "test": {
+        "minSamples": 3,
+        "noGapMs": 16,
+        "temperatureMaxC": 50
+      }
+    },
+    "T": {
+      "branches": {
+        "k1": 70
+      },
+      "test": {
+        "minSamples": 3,
+        "noGapMs": 16,
+        "temperatureMaxC": 50
+      }
+    }
+  },
+  "promises": {
+    "P1": {
+      "site": "S",
+      "from": 70,
+      "through": 210,
+      "ordinaryKw": 76,
+      "fastKw": 28,
+      "maxLatencyMs": 40
+    },
+    "P2": {
+      "site": "S",
+      "from": 194,
+      "through": 249,
+      "ordinaryKw": 82,
+      "fastKw": 37,
+      "maxLatencyMs": 32
+    }
+  }
+}
